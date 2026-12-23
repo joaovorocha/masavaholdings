@@ -38,7 +38,7 @@
   li + li { margin-top: 6px; }
   li::marker { color: var(--text-3); }
   strong { font-weight: 650; }
-  blockquote { padding: 14px 16px; border-radius: 16px; background: var(--iris-soft); color: var(--text); }
+  blockquote { overflow-wrap: anywhere; padding: 14px 16px; border-radius: 16px; background: var(--iris-soft); color: var(--text); }
   a { color: var(--iris-text); }
   :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
   footer { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin: 24px auto 0; font-size: .875em; }
@@ -56,18 +56,17 @@
 <h2>Who receives texts</h2>
 <ul>
 <li>Booked guests: door access codes and the check-in window before arrival, and door lock notices during the stay.</li>
-<li>The home's cleaners: sign-in codes for the cleaning page and checkout times for upcoming turnovers.</li>
+<li>The home's cleaners: notices that a washer or dryer load is finished during a turnover.</li>
 <li>The hosts: door lock alerts.</li>
 </ul>
 <h2>How people opt in</h2>
 <p>Opt-in is verbal or written, directly with the host. A guest or cleaner gives the host their mobile number, in a booking message or in person, and the host reads or sends this script:</p>
 <blockquote>"MASAVA HOLDINGS LLC can text you your door codes, stay notices and work notices at this number. About 1 to 10 messages per stay or turnover. Message and data rates may apply. Reply HELP for help and STOP to opt out at any time. Our Terms are at https://masavaholdings.com/sms/terms.html and our Privacy Policy at https://masavaholdings.com/sms/privacy.html. Do you agree to receive these texts? Please reply yes or no."</blockquote>
-<p>We text the number only after the person answers yes. The first text confirms enrollment:</p>
-<blockquote>"MASAVA HOLDINGS LLC: you are enrolled for stay and door-code texts. Msg and data rates may apply. Reply HELP for help, STOP to opt out."</blockquote>
+<p>We text the number only after the person answers yes. Every text names MASAVA HOLDINGS LLC and ends with "Reply STOP to opt out."</p>
 <h2>Keywords</h2>
 <ul>
-<li>STOP (also CANCEL, END, QUIT, UNSUBSCRIBE): no further texts. Reply: "MASAVA HOLDINGS LLC: you are unsubscribed and will get no more texts. Reply START to resubscribe."</li>
-<li>HELP: "MASAVA HOLDINGS LLC: stay and door-code texts. Msg and data rates may apply. Reply STOP to opt out. For help, message your host in the booking app."</li>
+<li>STOP (also CANCEL, END, QUIT, UNSUBSCRIBE): no further texts. Reply: "You have successfully been unsubscribed. You will not receive any more messages from this number. Reply START to resubscribe."</li>
+<li>HELP: "Reply STOP to unsubscribe. Msg&amp;Data Rates May Apply." You can also message your host in the booking app.</li>
 <li>START: re-enrolls a number that opted out.</li>
 </ul>
 <p>There is no marketing. Consent to texts is not a condition of a booking.</p>
